@@ -1,6 +1,6 @@
 # Document RAG API
 
-A portfolio-grade, multi-PDF Retrieval-Augmented Generation backend built with
+A multi-PDF Retrieval-Augmented Generation backend built with
 FastAPI, PyMuPDF, Sentence Transformers, FAISS, SQLite, and optional Groq.
 
 ## Features
